@@ -1,1 +1,1 @@
-Welcome to the Embedded-Project wiki!
+Welcome to the ESP-32-Smart-Study-Desk wiki!
