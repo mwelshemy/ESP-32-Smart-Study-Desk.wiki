@@ -1,1 +1,1 @@
-Welcome to the ESP-32-Smart-Study-Desk Wiki!
+Welcome to the ESP32 Smart Study Desk Wiki!
